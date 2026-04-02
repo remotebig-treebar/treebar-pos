@@ -1,1 +1,30 @@
-# treebar-pos
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tree Bar POS</title>
+</head>
+
+<body>
+
+<h1>POS ร้าน Tree Bar</h1>
+
+<button onclick="send()">ทดสอบ API</button>
+
+<script>
+
+async function send(){
+
+await fetch("https://script.google.com/macros/s/XXXXX/exec",{
+method:"POST",
+body:JSON.stringify({menu:"beer"})
+})
+
+alert("ส่งข้อมูลแล้ว")
+
+}
+
+</script>
+
+</body>
+</html>
